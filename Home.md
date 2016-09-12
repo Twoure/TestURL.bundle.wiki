@@ -16,7 +16,7 @@ This plugin creates a new channel within [Plex Media Server](https://plex.tv/) (
 ## Example(s)
 Example test URL: http://proxyunblocker.org
 
-Open the channel. It will appear empty within the Plex Web Client, because the only input field is the search bar at the top.
+Open the channel. It will appear empty within the Plex Web Client, because the only input field is the search bar at the top. Select the empty search box, and type in a test URL.
 
 ![](http://i.imgur.com/batAuPT.png)
 
